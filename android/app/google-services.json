@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "800373239736",
+    "project_id": "brides-marketplace-6e1cd",
+    "storage_bucket": "brides-marketplace-6e1cd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:800373239736:android:c32ac6841d177a1122294d",
+        "android_client_info": {
+          "package_name": "com.example.brides_marketplace"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "800373239736-63s49heq3im9rob3u5k8tg61jft9tpcc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC9FavnPSsC4KmQ32HSFzPmVtAGYFs_Thg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "800373239736-63s49heq3im9rob3u5k8tg61jft9tpcc.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

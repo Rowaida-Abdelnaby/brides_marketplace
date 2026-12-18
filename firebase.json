@@ -1,0 +1,26 @@
+{
+    "flutter":  {
+                    "platforms":  {
+                                      "android":  {
+                                                      "default":  {
+                                                                      "projectId":  "brides-marketplace-6e1cd",
+                                                                      "appId":  "1:800373239736:android:c32ac6841d177a1122294d",
+                                                                      "fileOutput":  "android/app/google-services.json"
+                                                                  }
+                                                  },
+                                      "dart":  {
+                                                   "lib/firebase_options.dart":  {
+                                                                                     "projectId":  "brides-marketplace-6e1cd",
+                                                                                     "configurations":  {
+                                                                                                            "android":  "1:800373239736:android:c32ac6841d177a1122294d",
+                                                                                                            "web":  "1:800373239736:web:3a53b3001bd31fa222294d"
+                                                                                                        }
+                                                                                 }
+                                               }
+                                  }
+                },
+    "firestore":  {
+                      "rules":  "firestore.rules",
+                      "indexes":  "firestore.indexes.json"
+                  }
+}
